@@ -1,0 +1,4 @@
+<!--templates-->
+<div *ngIf="user.isAdmin else sinPermisos">eres admin</div>
+
+<ng-template #sinPermisos>No eres admin</ng-template>

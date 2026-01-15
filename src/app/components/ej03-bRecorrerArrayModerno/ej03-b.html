@@ -1,0 +1,20 @@
+<h1>Lista profes Moderno</h1>
+@for(profe of profes; track profe){
+    <li>{{profe}}</li>
+}@empty{
+    <p>no hay nah</p>
+}
+<br>
+<h1>Lista productos</h1>
+
+@for(producto of productos; track producto){
+    <li>{{producto.nombre}} {{producto.precio}}</li>
+}@empty{
+    <p>no hay nah productos</p>
+}
+<br>
+<h1>Datos usuario</h1>
+
+@for(dato of usuario | keyvalue; track dato.key ){
+    <li>{{dato.key}} {{dato.value}}</li>
+}

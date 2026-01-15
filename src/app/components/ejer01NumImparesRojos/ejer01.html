@@ -1,0 +1,21 @@
+<p>Crea un componente angular que dada una lista de numeros (array)
+    Muestra (el template) los numeros impares
+    y las superiores a 100 mostrar de color rojo
+</p>
+
+
+@for(numero of numeros; track numero){
+    @if(!isEven(numero)) {
+        <p [class.texto-red]="numero>100">{{numero}}</p>
+    }
+
+}@empty{
+    <p>no hay nah</p>
+}
+
+
+
+
+
+
+

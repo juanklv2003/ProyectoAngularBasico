@@ -1,0 +1,8 @@
+<p>listado de personajes de rick and morty</p>
+<!--@let permite crear una variable-->
+@let personajes= (personajes$ | async)?.results;
+
+@for(personaje of personajes;  track personaje.id){<!--track es el KEY de react-->
+    <p>{{personaje.name}}</p>
+    <img [src]="personaje.image" width="100px">
+}

@@ -1,0 +1,8 @@
+<p>Personajes rick and morty</p>
+
+@for(personaje of personajes; track personaje.id){
+    <p>{{personaje.name}}</p>
+    <img [src]="personaje.image"/>
+}@empty {
+    <p>no hay personajes</p>
+}

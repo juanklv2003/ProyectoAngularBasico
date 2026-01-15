@@ -1,0 +1,8 @@
+<p>ej07 works!</p>
+<div class="pink">esto es rosa</div>
+<div [class.pink]="theme==='pastel'">esto es pastel</div>
+<div [class.pink]="theme==='dark'">esto es un div</div>
+<!--<div [class.bd-red-100]="theme==='dark'">esto es un div</div> NO FUNCIONA-->
+<div [ngClass]="{'bg-blue-600':theme==='pastel'}">esto es algo</div>
+<div class="{{theme==='pastel'?'bg-red-700':''}}">hola</div>
+

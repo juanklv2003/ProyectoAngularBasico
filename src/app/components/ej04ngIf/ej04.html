@@ -1,0 +1,8 @@
+<!--directiva ngif-->
+<p>el valor del numero es: {{numero}}</p>
+
+<button (click)="incrementar()">incrementar</button><br>
+<button (click)="decrementar()">decrementar</button>
+<br>
+<p *ngIf="numero%2===0">el numero es par</p>
+<p *ngIf="numero%2!==0">el numero es impar</p>
