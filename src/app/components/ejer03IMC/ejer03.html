@@ -1,16 +1,16 @@
 <!--crea un formulario donde el usuario pueda introducir altura y peso
 cuando el formulario se envie, se mostrara el imc (indice masa corporal) de esa persona-->
-<form action="" class="example-form">
+<form action="" class="example-form" (ngSubmit)="handleSubmit()">
     <mat-form-field class="example-full-width">
     <mat-label>Altura</mat-label>
-    <input matInput placeholder="Altura Cm" value="" type="number" #altura>
+    <input matInput placeholder="Altura (m)" value="" type="number" name="altura" [(ngModel)]="altura">
   </mat-form-field>
   <mat-form-field class="example-full-width">
     <mat-label>Peso</mat-label>
-    <input matInput placeholder="Peso Kg" value="" type="number" #peso>
+    <input matInput placeholder="Peso Kg" value="" type="number" name="peso" [(ngModel)]="peso">
   </mat-form-field>
 
-    <button matButton="tonal" (click)="getImc(+peso.value, +altura.value)">Calcular IMC</button><br><br>
+    <button matButton="tonal">Calcular IMC</button><br><br>
 
-    <div>Tu IMC es: <b>{{resultado}}</b></div>
+    <div>Tu IMC es: <b>{{imc}}</b></div>
 </form>

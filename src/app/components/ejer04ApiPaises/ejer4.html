@@ -1,0 +1,11 @@
+<!--crea un componenete en angular q deje listar paises usa el api restcountries.com/v3.1-->
+
+<!--Permita buscar por nombre de pais-->
+<p>paises chulos</p>
+<!--@let permite crear una variable-->
+@let countries= (countries$ | async);
+
+@for(countrie of countries; track countrie.name.common){<!--track es el KEY de react-->
+    <p>{{countrie.name.common}}</p>
+    <img [src]="countrie.flags.png" width="100px">
+}

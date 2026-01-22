@@ -12,12 +12,12 @@ import { MatInputModule } from '@angular/material/input';
   styleUrl: './ejer03.css',
 })
 export class Ejer03 {
-  //peso/altura^2
-  resultado=0.0
+  altura=0
+  peso=0
+  imc=0.0
 
-  getImc(peso:number, altura:number){
-    const alturaMetros= altura/100
-    this.resultado= peso/alturaMetros**2
+  handleSubmit(){
+    this.imc=this.peso/this.altura**2
   }
   
   

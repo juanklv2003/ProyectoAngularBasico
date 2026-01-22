@@ -21,11 +21,22 @@ import { Ejer2 } from './components/ejer02/ejer2';
 import { Ej13Hijo } from './components/ej13-hijo/ej13-hijo';
 import { Ej14 } from './components/ej14Api/ej14';
 import { Ej14b } from './components/ej14b ApiNew/ej14b';
-import { Ej18 } from './components/ej18/ej18';
+import { Ej18 } from './components/ej18QueryParams/ej18';
 import { Ej17 } from './components/ej17UrlParams/ej17';
 import { Ej16 } from './components/ej16AngularMaterial/ej16';
 import { Ej15 } from './components/ej15Templates/ej15';
 import { Ejer03 } from './components/ejer03IMC/ejer03';
+import { Ejer4 } from './components/ejer04ApiPaises/ejer4';
+import { Ej19 } from './components/ej19FormulariosReactivos/ej19';
+import { Ej20A } from './components/ej20-aPipesAsync/ej20-a';
+import { Ej20B } from './components/ej20-bPipeDelayStartWith/ej20-b';
+import { Ej20C } from './components/ej20-cMapPipe/ej20-c';
+import { Ej20D } from './components/ej20-dFromToArray/ej20-d';
+import { Ej20E } from './components/ej20-ePipeTap/ej20-e';
+import { Ej20H } from './components/ej20-h/ej20-h';
+import { Ej20I } from './components/ej20-i/ej20-i';
+import { Ej20G } from './components/ej20-g/ej20-g';
+import { Ej20F } from './components/ej20-fFormControl/ej20-f';
 
 export const routes: Routes = [
     {path: 'ej00-introduccion', component: Ej00Introduccion},
@@ -54,4 +65,15 @@ export const routes: Routes = [
     {path: 'ej17/:id', component: Ej17},
     {path: 'ej18', component: Ej18},
     {path: 'ejer03', component: Ejer03},
+    {path: 'ejer4', component: Ejer4},
+    {path: 'ej19', component: Ej19},
+    {path: 'ej20-a', component: Ej20A},
+    {path: 'ej20-b', component: Ej20B},
+    {path: 'ej20-c', component: Ej20C},
+    {path: 'ej20-d', component: Ej20D},
+    {path: 'ej20-e', component: Ej20E},
+    {path: 'ej20-f', component: Ej20F},
+    {path: 'ej20-g', component: Ej20G},
+    {path: 'ej20-h', component: Ej20H},
+    {path: 'ej20-i', component: Ej20I},
 ];

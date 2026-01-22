@@ -1,0 +1,27 @@
+<form action="" [formGroup]="form" (ngSubmit)="handleSubmit()">
+    <label for="">Nombre</label><input class="border" type="text" name="name" formControlName="name">
+    
+    @if(form.get('name')?.invalid && form.get('name')?.dirty){
+        <small>
+            @if(form.get('name')?.hasError('required')){
+        
+                <p class="text-red-600">EL campo es obligatorio</p>
+            }@if(form.get('name')?.hasError('minlength')){
+        
+                <p class="text-red-600">debe tener como minimo 3 letras</p>
+            }
+        </small>
+    }
+    <br>
+    <label for="">Email</label><input class="border" type="text" name="email" formControlName="email">
+         @if(form.get('email')?.invalid && form.get('email')?.dirty){
+        <small>
+            @if(form.get('email')?.hasError('email')){
+        
+                <p class="text-red-600">Introduce email correcto</p>
+            }
+        </small>
+    }
+<br>
+    <button matButton="outlined" [disabled]="form.invalid">Enviar</button>
+</form>
